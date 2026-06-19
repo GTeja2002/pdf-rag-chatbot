@@ -102,7 +102,19 @@ streamlit run app.py
 * Conversation memory
 * Cloud deployment
 
-
+PDF Files
+   ↓
+Chunking
+   ↓
+Embeddings
+   ↓
+FAISS
+   ↓
+Retriever
+   ↓
+Groq LLM
+   ↓
+Answer
 
 
 
